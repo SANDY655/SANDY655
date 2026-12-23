@@ -8,7 +8,7 @@
 
 ## 👨‍💻 About Me
 
-- 🎓 Pre-Final Year Computer Science Engineering Student  
+- 🎓 Final Year Computer Science Engineering Student  
 - 🤖 Currently building **AI-Powered Bug Tracker with Git Traceability & SLA Monitoring**  
 - 🧠 Learning Machine Learning, NLP & Neural Networks  
 - 🚀 Interested in AI System Design & Backend Development  
